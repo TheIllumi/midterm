@@ -20,3 +20,18 @@
 * **Context**: Application required a local MySQL instance to start up, causing friction for quick demonstrations, code reviews, and automated testing.
 * **Decision**: Introduce Spring Profiles: `h2` (in-memory, active by default for immediate out-of-the-box execution) and `mysql` (externalized via environment variables for production).
 * **Consequences**: Zero-setup local execution for reviewers while maintaining production support for MySQL.
+
+## ADR-004: RFC 7807 Problem Details Error Representation
+
+* **Status**: Accepted
+* **Context**: Application returned unhandled 500 HTML error pages or default Spring error maps without structured field error details.
+* **Decision**: Implement a global `@RestControllerAdvice` (`GlobalExceptionHandler`) returning standardized RFC 7807 Problem Details JSON bodies (`ErrorResponse`).
+* **Consequences**: Predictable API error format across all client applications with detailed field-level validation messages.
+
+## ADR-005: Constructor Injection over Field Injection
+
+* **Status**: Accepted
+* **Context**: Controllers and services used `@Autowired` field injection, making unit testing difficult without reflection and hiding dependencies.
+* **Decision**: Enforce constructor injection using Lombok `@RequiredArgsConstructor` and `private final` fields.
+* **Consequences**: Immutable dependencies, explicit constructor contracts, and simplified unit testing.
+

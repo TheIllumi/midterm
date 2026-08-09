@@ -88,55 +88,45 @@ For detailed architectural decisions and ADRs, see [`docs/architecture.md`](file
 
 ---
 
-## 6. Installation & Prerequisites
+## 6. Project Documentation Index
 
-### Prerequisites
-* **Java 17 SDK** or higher installed.
-* **Maven 3.8+** (or use the included `./mvnw` wrapper).
-* *(Optional)* **MySQL 8.x** running locally if using the `mysql` profile.
+For detailed guides, architectural specifications, and integration references, see:
 
-### Quickstart (Zero-Configuration H2 In-Memory DB)
-
-1. **Clone the repository**:
-   ```bash
-   git clone https://github.com/sedmugen/expense-tracker-api.git
-   cd expense-tracker-api
-   ```
-2. **Build and test the application**:
-   ```bash
-   ./mvnw clean test
-   ```
-3. **Run the server**:
-   ```bash
-   ./mvnw spring-boot:run
-   ```
-4. **Access the application**:
-   * **Swagger UI**: `http://localhost:8080/swagger-ui.html`
-   * **H2 Console**: `http://localhost:8080/h2-console` *(JDBC URL: `jdbc:h2:mem:expensetrackerdb`, Username: `sa`, Password: empty)*
+* 📖 **[Setup & Installation Guide](docs/setup.md)**: Environment configuration, Maven wrapper, H2, and MySQL setup.
+* 🚀 **[API Usage & Integration Guide](docs/usage.md)**: Request/response JSON payloads, status codes, and RFC 7807 error handling.
+* 🛠️ **[Development & Contributor Guide](docs/development.md)**: Coding standards, layered architecture rules, testing, and git conventions.
+* 🏗️ **[Architecture & System Design](docs/architecture.md)**: Comprehensive architectural diagrams and layer definitions.
+* 📋 **[OpenAPI Endpoint Reference](docs/api.md)**: Complete endpoint summary table.
+* 📑 **[Architecture Decision Records (ADRs)](docs/decisions.md)**: Key architectural choices and trade-offs.
 
 ---
 
-## 7. Running with MySQL Profile
+## 7. Installation & Quickstart
 
-To run against a local or remote MySQL database:
+See the full **[Setup & Installation Guide](docs/setup.md)** for detailed instructions.
 
-1. Copy `.env.example` to `.env` or set environment variables:
-   ```bash
-   export SPRING_PROFILES_ACTIVE=mysql
-   export DB_URL=jdbc:mysql://localhost:3306/expense_tracker_db?createDatabaseIfNotExist=true
-   export DB_USERNAME=root
-   export DB_PASSWORD=your_password
-   ```
-2. Run the application with the `mysql` profile:
-   ```bash
-   ./mvnw spring-boot:run -Dspring-boot.run.profiles=mysql
-   ```
+### Quickstart (Zero-Configuration H2 In-Memory DB)
+
+```bash
+# Clone the repository
+git clone https://github.com/sedmugen/expense-tracker-api.git
+cd expense-tracker-api
+
+# Build and run unit & integration tests
+./mvnw clean test
+
+# Launch application
+./mvnw spring-boot:run
+```
+
+* **Swagger UI**: Access `http://localhost:8080/swagger-ui.html`
+* **H2 Console**: Access `http://localhost:8080/h2-console` *(JDBC URL: `jdbc:h2:mem:expensetrackerdb`, Username: `sa`)*
 
 ---
 
 ## 8. API Endpoint Reference
 
-See [`docs/api.md`](file:///d:/GitHub/midterm/docs/api.md) for full endpoint specifications.
+See the **[API Usage Guide](docs/usage.md)** and **[OpenAPI Reference](docs/api.md)** for full request/response examples.
 
 ### Sample API Request
 
@@ -173,6 +163,8 @@ See [`docs/api.md`](file:///d:/GitHub/midterm/docs/api.md) for full endpoint spe
 
 ---
 
-## 10. License
+## 10. License & Contributing
 
-This project is open-source software licensed under the [MIT License](LICENSE).
+* **License**: Open-source software licensed under the [MIT License](LICENSE).
+* **Contributing**: See [CONTRIBUTING.md](CONTRIBUTING.md) and [Development Guide](docs/development.md) for pull request guidelines.
+
