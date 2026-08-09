@@ -8,17 +8,17 @@ The Expense Tracker API is built on a clean, layered Spring Boot 3 architecture 
 
 ```mermaid
 graph TD
-    Client[Client / Frontend Application] -->|HTTP / JSON| ControllerLayer[Controller Layer]
+    Client["Client / Frontend Application"] -->|HTTP / JSON| ControllerLayer["Controller Layer"]
     
     subgraph Spring Boot Application
-        ControllerLayer -->|Validates Request DTOs| ServiceLayer[Service Layer]
-        ServiceLayer -->|Domain Business Logic| RepositoryLayer[Repository Layer]
+        ControllerLayer -->|Validates Request DTOs| ServiceLayer["Service Layer"]
+        ServiceLayer -->|Domain Business Logic| RepositoryLayer["Repository Layer"]
         ServiceLayer -->|DTO Mapping| ControllerLayer
         
-        GlobalHandler[@RestControllerAdvice] -.->|Intercepts Exceptions| ControllerLayer
+        GlobalHandler["Global Exception Handler"] -.->|Intercepts Exceptions| ControllerLayer
     end
     
-    RepositoryLayer -->|Spring Data JPA / Hibernate| Database[(Database: H2 / MySQL)]
+    RepositoryLayer -->|Spring Data JPA / Hibernate| Database[("Database: H2 / MySQL")]
 ```
 
 

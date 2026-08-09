@@ -75,16 +75,16 @@ The application strictly adheres to a multi-tiered architecture, enforcing separ
 
 ```mermaid
 graph TD
-    Client[HTTP Client / Frontend] -->|HTTP / JSON| ControllerLayer[REST Controller Layer]
+    Client["HTTP Client / Frontend"] -->|HTTP / JSON| ControllerLayer["REST Controller Layer"]
     
     subgraph Spring Boot 3 Core
-        ControllerLayer -->|DTO Validation| ServiceLayer[Service Layer]
-        ServiceLayer -->|Entity Management| RepositoryLayer[Spring Data JPA Repositories]
+        ControllerLayer -->|DTO Validation| ServiceLayer["Service Layer"]
+        ServiceLayer -->|Entity Management| RepositoryLayer["Spring Data JPA Repositories"]
         
-        GlobalAdvice[@RestControllerAdvice] -.->|RFC 7807 Exception Format| ControllerLayer
+        GlobalAdvice["Global Exception Handler"] -.->|RFC 7807 Exception Format| ControllerLayer
     end
     
-    RepositoryLayer -->|Hibernate ORM| Database[(H2 / MySQL Database)]
+    RepositoryLayer -->|Hibernate ORM| Database[("H2 / MySQL Database")]
 ```
 
 For detailed architectural decisions and ADRs, see [`docs/architecture.md`](file:///d:/GitHub/midterm/docs/architecture.md) and [`docs/decisions.md`](file:///d:/GitHub/midterm/docs/decisions.md).
