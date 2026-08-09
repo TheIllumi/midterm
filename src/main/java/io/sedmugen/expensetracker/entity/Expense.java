@@ -9,6 +9,10 @@ import lombok.*;
 import java.math.BigDecimal;
 import java.time.LocalDate;
 
+/**
+ * JPA Entity representing an individual financial expense record in the Expense Tracker database,
+ * containing foreign key references to associated Member and Category entities.
+ */
 @Getter
 @Setter
 @NoArgsConstructor
@@ -17,6 +21,7 @@ import java.time.LocalDate;
 @Entity
 @Table(name = "expenses")
 public class Expense {
+
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)

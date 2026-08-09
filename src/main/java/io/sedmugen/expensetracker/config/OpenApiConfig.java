@@ -7,9 +7,18 @@ import io.swagger.v3.oas.models.info.License;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 
+/**
+ * OpenAPI 3.0 configuration bean specifying metadata, title, version,
+ * contact details, and license information for Swagger UI documentation.
+ */
 @Configuration
 public class OpenApiConfig {
 
+    /**
+     * Constructs custom OpenAPI specification metadata.
+     *
+     * @return configured OpenAPI object
+     */
     @Bean
     public OpenAPI customOpenAPI() {
         return new OpenAPI()
@@ -25,3 +34,4 @@ public class OpenApiConfig {
                                 .url("https://opensource.org/licenses/MIT")));
     }
 }
+

@@ -6,6 +6,9 @@ import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;
 import lombok.*;
 
+/**
+ * JPA Entity representing a group or personal member profile in the Expense Tracker database.
+ */
 @Getter
 @Setter
 @NoArgsConstructor
@@ -16,6 +19,7 @@ import lombok.*;
     @UniqueConstraint(name = "uk_member_email", columnNames = "email")
 })
 public class Member {
+
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)

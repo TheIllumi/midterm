@@ -6,6 +6,9 @@ import lombok.*;
 import java.time.LocalDateTime;
 import java.util.Map;
 
+/**
+ * Standardized RFC 7807 Problem Details response object returned by GlobalExceptionHandler.
+ */
 @Getter
 @Setter
 @NoArgsConstructor
@@ -13,6 +16,7 @@ import java.util.Map;
 @Builder
 @JsonInclude(JsonInclude.Include.NON_NULL)
 public class ErrorResponse {
+
     private LocalDateTime timestamp;
     private int status;
     private String error;

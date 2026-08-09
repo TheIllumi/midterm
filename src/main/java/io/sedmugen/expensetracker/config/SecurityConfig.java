@@ -15,10 +15,21 @@ import org.springframework.web.cors.UrlBasedCorsConfigurationSource;
 import java.util.Arrays;
 import java.util.List;
 
+/**
+ * Spring Security configuration defining stateless authentication filters,
+ * CORS policy, frame options for H2 console, and endpoint authorization permissions.
+ */
 @Configuration
 @EnableWebSecurity
 public class SecurityConfig {
 
+    /**
+     * Configures the main Spring Security filter chain.
+     *
+     * @param http HttpSecurity instance to configure
+     * @return configured SecurityFilterChain
+     * @throws Exception if a security configuration error occurs
+     */
     @Bean
     public SecurityFilterChain securityFilterChain(HttpSecurity http) throws Exception {
         http
@@ -40,6 +51,11 @@ public class SecurityConfig {
         return http.build();
     }
 
+    /**
+     * Configures global CORS settings for cross-origin client requests.
+     *
+     * @return configured CorsConfigurationSource
+     */
     @Bean
     public CorsConfigurationSource corsConfigurationSource() {
         CorsConfiguration configuration = new CorsConfiguration();
@@ -52,3 +68,4 @@ public class SecurityConfig {
         return source;
     }
 }
+

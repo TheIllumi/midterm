@@ -14,10 +14,15 @@ import org.springframework.transaction.annotation.Transactional;
 import java.util.List;
 import java.util.stream.Collectors;
 
+/**
+ * Service implementation for managing member records, email uniqueness validation,
+ * and mapping between Member entities and DTOs.
+ */
 @Service
 @RequiredArgsConstructor
 @Transactional(readOnly = true)
 public class MemberServiceImpl implements MemberService {
+
 
     private final MemberRepository memberRepository;
 

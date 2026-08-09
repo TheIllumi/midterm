@@ -14,10 +14,15 @@ import org.springframework.transaction.annotation.Transactional;
 import java.util.List;
 import java.util.stream.Collectors;
 
+/**
+ * Service implementation for managing expense category records, uniqueness validation,
+ * and mapping between Category entities and DTOs.
+ */
 @Service
 @RequiredArgsConstructor
 @Transactional(readOnly = true)
 public class CategoryServiceImpl implements CategoryService {
+
 
     private final CategoryRepository categoryRepository;
 

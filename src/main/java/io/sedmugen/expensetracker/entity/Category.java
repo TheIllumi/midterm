@@ -5,6 +5,9 @@ import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;
 import lombok.*;
 
+/**
+ * JPA Entity representing an expense classification category in the Expense Tracker database.
+ */
 @Getter
 @Setter
 @NoArgsConstructor
@@ -13,6 +16,7 @@ import lombok.*;
 @Entity
 @Table(name = "categories")
 public class Category {
+
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)

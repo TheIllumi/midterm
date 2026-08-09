@@ -19,10 +19,15 @@ import org.springframework.transaction.annotation.Transactional;
 import java.util.List;
 import java.util.stream.Collectors;
 
+/**
+ * Service implementation for managing expense records, executing member and category reference resolution,
+ * and mapping between Expense entities and DTOs.
+ */
 @Service
 @RequiredArgsConstructor
 @Transactional(readOnly = true)
 public class ExpenseServiceImpl implements ExpenseService {
+
 
     private final ExpenseRepository expenseRepository;
     private final MemberRepository memberRepository;

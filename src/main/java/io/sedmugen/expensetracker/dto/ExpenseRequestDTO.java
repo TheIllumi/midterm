@@ -8,12 +8,16 @@ import lombok.*;
 import java.math.BigDecimal;
 import java.time.LocalDate;
 
+/**
+ * Data Transfer Object for recording or updating financial expense records.
+ */
 @Getter
 @Setter
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder
 public class ExpenseRequestDTO {
+
 
     @NotNull(message = "Expense date is required")
     private LocalDate date;
