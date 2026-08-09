@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bannerBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#311042"/>
+    </linearGradient>
+    
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="300" rx="16" fill="url(#bannerBg)"/>
+  <rect x="2" y="2" width="1196" height="296" rx="14" fill="none" stroke="#475569" stroke-width="2" stroke-opacity="0.5"/>
+  
+  <!-- Grid overlay lines -->
+  <path d="M 0 60 L 1200 60 M 0 120 L 1200 120 M 0 180 L 1200 180 M 0 240 L 1200 240" stroke="#ffffff" stroke-opacity="0.03" stroke-width="1"/>
+  <path d="M 200 0 L 200 300 M 400 0 L 400 300 M 600 0 L 600 300 M 800 0 L 800 300 M 1000 0 L 1000 300" stroke="#ffffff" stroke-opacity="0.03" stroke-width="1"/>
+  
+  <!-- Glowing Hexagon / Icon Base -->
+  <g transform="translate(100, 150)">
+    <polygon points="0,-50 43,-25 43,25 0,50 -43,25 -43,-25" fill="#4f46e5" fill-opacity="0.3" stroke="#818cf8" stroke-width="3" filter="url(#glow)"/>
+    <text x="0" y="10" font-family="-apple-system, sans-serif" font-size="32" font-weight="800" fill="#ffffff" text-anchor="middle">$</text>
+  </g>
+  
+  <!-- Title & Subtitle -->
+  <text x="180" y="135" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="900" fill="url(#titleGrad)">
+    Expense Tracker REST API
+  </text>
+  
+  <text x="180" y="175" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="400" fill="#94a3b8">
+    Production-grade backend service for personal &amp; group expense management
+  </text>
+  
+  <!-- Badges Pill Containers -->
+  <g transform="translate(180, 210)">
+    <!-- Pill 1: Java 17 -->
+    <rect x="0" y="0" width="100" height="30" rx="15" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+    <text x="50" y="20" font-family="sans-serif" font-size="12" font-weight="700" fill="#38bdf8" text-anchor="middle">Java 17</text>
+
+    <!-- Pill 2: Spring Boot 3 -->
+    <rect x="115" y="0" width="130" height="30" rx="15" fill="#1e293b" stroke="#4ade80" stroke-width="1.5"/>
+    <text x="180" y="20" font-family="sans-serif" font-size="12" font-weight="700" fill="#4ade80" text-anchor="middle">Spring Boot 3</text>
+
+    <!-- Pill 3: JPA / Hibernate -->
+    <rect x="260" y="0" width="120" height="30" rx="15" fill="#1e293b" stroke="#a78bfa" stroke-width="1.5"/>
+    <text x="320" y="20" font-family="sans-serif" font-size="12" font-weight="700" fill="#a78bfa" text-anchor="middle">Spring Data</text>
+
+    <!-- Pill 4: Swagger UI -->
+    <rect x="395" y="0" width="120" height="30" rx="15" fill="#1e293b" stroke="#fbbf24" stroke-width="1.5"/>
+    <text x="455" y="20" font-family="sans-serif" font-size="12" font-weight="700" fill="#fbbf24" text-anchor="middle">OpenAPI 3.0</text>
+  </g>
+</svg>

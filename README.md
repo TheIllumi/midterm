@@ -1,3 +1,5 @@
+![Expense Tracker API Banner](assets/images/banner.svg)
+
 # Expense Tracker API
 
 > A production-grade RESTful API service for personal and group expense management built with Java 17, Spring Boot 3, Spring Data JPA, and MySQL / H2.
@@ -11,8 +13,9 @@
 
 ## 1. Visual Showcase & Demo
 
-### Architecture Diagram
+### System Architecture Overview
 ![System Architecture Diagram](assets/images/architecture_diagram.svg)
+
 
 ### OpenAPI Endpoints Overview
 ```
