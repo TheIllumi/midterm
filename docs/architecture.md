@@ -4,6 +4,8 @@
 
 The Expense Tracker API is built on a clean, layered Spring Boot 3 architecture designed for high maintainability, testability, and strict separation of concerns.
 
+![System Architecture Diagram](../assets/images/architecture_diagram.svg)
+
 ```mermaid
 graph TD
     Client[Client / Frontend Application] -->|HTTP / JSON| ControllerLayer[Controller Layer]
@@ -18,6 +20,7 @@ graph TD
     
     RepositoryLayer -->|Spring Data JPA / Hibernate| Database[(Database: H2 / MySQL)]
 ```
+
 
 ## Layer Definitions
 

@@ -11,9 +11,10 @@
 
 ## 1. Visual Showcase & Demo
 
-### Interactive Swagger UI API Documentation
-![OpenAPI Swagger UI Documentation](assets/images/.gitkeep)
+### Architecture Diagram
+![System Architecture Diagram](assets/images/architecture_diagram.svg)
 
+### OpenAPI Endpoints Overview
 ```
 +-----------------------------------------------------------------------------------+
 |  EXPENSE TRACKER REST API - OpenApi 3.0                                           |
@@ -26,6 +27,7 @@
 |  GET    /api/v1/expenses      Query expenses with filtration                      |
 +-----------------------------------------------------------------------------------+
 ```
+
 
 ---
 
