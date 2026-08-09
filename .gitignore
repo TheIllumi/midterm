@@ -31,3 +31,8 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Local context & portfolio guidelines ###
+context.md
+PORTFOLIO-STANDARDS.md
+
